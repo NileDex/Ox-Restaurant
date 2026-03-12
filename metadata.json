@@ -1,0 +1,7 @@
+{
+  "name": "Ox Restaurant & Lounge",
+  "description": "Premium dining, cocktails, shisha & lounge in Victoria Island, Lagos. Experience the pinnacle of dark luxury.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
